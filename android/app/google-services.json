@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333098022267",
+    "project_id": "fastestfingersfirst-baedc",
+    "storage_bucket": "fastestfingersfirst-baedc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333098022267:android:87cbc7c61d740a1e96f9de",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlGGBK31GuVxpRALoGZ6zFKAsTu18jbPc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
